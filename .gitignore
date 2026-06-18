@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- Node / frontend build ---
+desktop/node_modules/
+desktop/dist/
+desktop/dist-ssr/
+*.local
+
+# --- Rust / Tauri build artifacts ---
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+
+# --- Dev / build logs ---
+*.log
+
+# --- Media / test content (add via Git LFS if you want samples in-repo) ---
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
